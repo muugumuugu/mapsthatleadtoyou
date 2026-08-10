@@ -1,0 +1,14 @@
+{
+  "name": "Map Maker",
+  "short_name": "Maps",
+  "description": "Create offline maps, download tiles, and navigate with GPS without internet.",
+  "start_url": "./landing.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a1a1a",
+  "orientation": "any",
+  "icons": [
+    { "src": "app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

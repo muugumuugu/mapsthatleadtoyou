@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <!-- White background -->
+  <rect width="192" height="192" fill="#ffffff"/>
+
+  <!-- Map frame -->
+  <rect x="24" y="24" width="144" height="144" fill="#f5f5f5" stroke="#000" stroke-width="2"/>
+
+  <!-- Grid lines (cartographic style) -->
+  <g stroke="#e0e0e0" stroke-width="0.5">
+    <line x1="60" y1="24" x2="60" y2="168"/>
+    <line x1="96" y1="24" x2="96" y2="168"/>
+    <line x1="132" y1="24" x2="132" y2="168"/>
+    <line x1="24" y1="60" x2="168" y2="60"/>
+    <line x1="24" y1="96" x2="168" y2="96"/>
+    <line x1="24" y1="132" x2="168" y2="132"/>
+  </g>
+
+  <!-- Stylized landmass (continents) -->
+  <g fill="#e8f4f8" stroke="#000" stroke-width="1">
+    <!-- Left continent -->
+    <ellipse cx="50" cy="70" rx="15" ry="20"/>
+    <!-- Right continent -->
+    <path d="M110 50 Q125 55 120 75 Q115 85 105 80 Q108 70 110 50 Z" fill="#e8f4f8" stroke="#000" stroke-width="1"/>
+    <!-- Bottom landmass -->
+    <polygon points="40,130 80,140 100,135 95,125 60,125" fill="#e8f4f8" stroke="#000" stroke-width="1"/>
+  </g>
+
+  <!-- Navigation lines (routes) -->
+  <g stroke="#1a73e8" stroke-width="1.5" fill="none" stroke-dasharray="2,2">
+    <path d="M50 70 Q75 80 110 65"/>
+    <path d="M110 65 Q120 90 70 130"/>
+  </g>
+
+  <!-- Key locations markers -->
+  <circle cx="50" cy="70" r="3" fill="#d32f2f"/>
+  <circle cx="110" cy="65" r="3" fill="#d32f2f"/>
+  <circle cx="70" cy="130" r="3" fill="#d32f2f"/>
+
+  <!-- Compass rose in corner -->
+  <g transform="translate(145, 50)">
+    <circle cx="0" cy="0" r="8" fill="none" stroke="#000" stroke-width="1"/>
+    <path d="M0 -6 L2 -2 L0 0 L-2 -2 Z" fill="#000"/>
+    <text x="0" y="12" font-size="8" font-weight="bold" text-anchor="middle" fill="#000">N</text>
+  </g>
+
+  <!-- Scale indicator -->
+  <g transform="translate(30, 155)">
+    <line x1="0" y1="0" x2="20" y2="0" stroke="#000" stroke-width="1"/>
+    <line x1="0" y1="-2" x2="0" y2="2" stroke="#000" stroke-width="1"/>
+    <line x1="20" y1="-2" x2="20" y2="2" stroke="#000" stroke-width="1"/>
+    <text x="10" y="10" font-size="7" text-anchor="middle" fill="#333">10 km</text>
+  </g>
+</svg>
